@@ -1,7 +1,7 @@
 <h2 align="center">Hi 👋, I'm Yuriel</h2>
 <h3 align="center">The world is as wide as a man can walk</h3>
 
-Hello, I am Yuriel 😎 aged 22 👶‍♂️, a tech geek 💻👨‍💻 who's totally smitten with 🌟 everything around here and is super curious about this fascinating world 🌎🌍🌏 (and maybe you too 😉).
+Hello, I am Yuriel 😎 aged 23 👶‍♂️, a tech geek 💻👨‍💻 who's totally smitten with 🌟 everything around here and is super curious about this fascinating world 🌎🌍🌏 (and maybe you too 😉).
 
 "Those who think it's the result are actually starting every stop, every stop, and every segment."
 
